@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="LibManSys1/LibManSys1.vcxproj" Id="91a80f58-e30b-48f6-add3-20e450e81951" />
+</Solution>

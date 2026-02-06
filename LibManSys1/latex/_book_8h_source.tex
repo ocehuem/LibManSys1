@@ -1,0 +1,59 @@
+\doxysection{Book.\+h}
+\hypertarget{_book_8h_source}{}\label{_book_8h_source}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <type\_traits>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}json.hpp"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <fstream>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}Utils.h"{}}}
+\DoxyCodeLine{00008\ \textcolor{keyword}{using\ }json\ =\ nlohmann::json;}
+\DoxyCodeLine{00009\ }
+\DoxyCodeLine{00010\ \textcolor{keywordtype}{bool}\ FindBook\ (\textcolor{keyword}{const}\ std::string\ bookTitle);}
+\DoxyCodeLine{00011\ \textcolor{keywordtype}{bool}\ removeBook\ (\textcolor{keyword}{const}\ std::string\ bookTitle);}
+\DoxyCodeLine{00012\ \textcolor{keywordtype}{bool}\ increaseBookbyOne\ (\textcolor{keyword}{const}\ std::string\ bookTitle);}
+\DoxyCodeLine{00013\ \textcolor{keywordtype}{bool}\ decreaseBookbyOne\ (\textcolor{keyword}{const}\ std::string\ bookTitle);}
+\DoxyCodeLine{00014\ \textcolor{keywordtype}{void}\ smartsearch\ (std::string\ searchingBookTitle);}
+\DoxyCodeLine{00015\ \textcolor{keywordtype}{void}\ smartsearchbyGenre\ (std::string\ searchingBookGenre);}
+\DoxyCodeLine{00016\ \textcolor{keyword}{template}<\textcolor{keyword}{typename}\ T>}
+\DoxyCodeLine{00017\ \textcolor{keywordtype}{bool}\ editDetails\ (\textcolor{keyword}{const}\ std::string\&\ bookTitle,\ \textcolor{keyword}{const}\ std::string\&\ fieldName,\ T\ newValue)}
+\DoxyCodeLine{00018\ \{}
+\DoxyCodeLine{00019\ \ \ \ \ json\ data\ =\ readJson\ (\textcolor{stringliteral}{"{}Book.json"{}});}
+\DoxyCodeLine{00020\ }
+\DoxyCodeLine{00021\ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keyword}{auto}\ it\ =\ data[\textcolor{stringliteral}{"{}books"{}}].begin\ ();\ it\ !=\ data[\textcolor{stringliteral}{"{}books"{}}].end\ ();\ ++it)\ \{}
+\DoxyCodeLine{00022\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ ((*it)[\textcolor{stringliteral}{"{}bookTitle"{}}]\ ==\ bookTitle)\ \{}
+\DoxyCodeLine{00023\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ \textcolor{keyword}{constexpr}\ (std::is\_arithmetic\_v<T>)\ \{}
+\DoxyCodeLine{00024\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (fieldName\ ==\ \textcolor{stringliteral}{"{}bookTotalCount"{}}\ \&\&\ newValue\ <\ (*it)[\textcolor{stringliteral}{"{}bookCountAvail"{}}].get<int>\ ())\ \{}
+\DoxyCodeLine{00025\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Total\ count\ cannot\ be\ less\ than\ available\ count\(\backslash\)n"{}};}
+\DoxyCodeLine{00026\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00027\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00028\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00029\ \ \ \ \ \ \ \ \ \ \ \ \ (*it)[fieldName]\ =\ newValue;}
+\DoxyCodeLine{00030\ \ \ \ \ \ \ \ \ \ \ \ \ std::ofstream\ out\ (\textcolor{stringliteral}{"{}Book.json"{}});}
+\DoxyCodeLine{00031\ \ \ \ \ \ \ \ \ \ \ \ \ out\ <<\ data.dump\ (5);}
+\DoxyCodeLine{00032\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00034\ \ \ \ \ \}}
+\DoxyCodeLine{00035\ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00036\ \}}
+\DoxyCodeLine{00037\ }
+\DoxyCodeLine{00038\ \textcolor{keyword}{class\ }Book\ \{}
+\DoxyCodeLine{00039\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keywordtype}{int}\ bookId;}
+\DoxyCodeLine{00041\ \ \ \ \ std::string\ bookTitle;}
+\DoxyCodeLine{00042\ \ \ \ \ std::string\ bookGenre;}
+\DoxyCodeLine{00043\ \ \ \ \ \textcolor{keywordtype}{int}\ bookCountAvail;}
+\DoxyCodeLine{00044\ \ \ \ \ \textcolor{keywordtype}{int}\ bookTotalCount;}
+\DoxyCodeLine{00045\ }
+\DoxyCodeLine{00046\ \ \ \ \ }
+\DoxyCodeLine{00047\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00048\ \ \ \ \ Book\ ();}
+\DoxyCodeLine{00049\ \ \ \ \ Book\ (\textcolor{keywordtype}{int}\ bookId1,\ \textcolor{keyword}{const}\ std::string\ bookTitle1,\ \textcolor{keyword}{const}\ std::string\ bookGenre1,\ \textcolor{keywordtype}{int}\ bookCountAvail1,\ \textcolor{keywordtype}{int}\ bookTotalCount1);}
+\DoxyCodeLine{00050\ \ \ \ \ \string~Book\ ()=\textcolor{keywordflow}{default};}
+\DoxyCodeLine{00051\ \ \ \ \ \textcolor{keyword}{friend}\ \textcolor{keyword}{class\ }Librarian;}
+\DoxyCodeLine{00052\ }
+\DoxyCodeLine{00053\ \ \ \ \ \textcolor{keywordtype}{bool}\ addABook\ ();\ \ \ }
+\DoxyCodeLine{00054\ \};}
+
+\end{DoxyCode}

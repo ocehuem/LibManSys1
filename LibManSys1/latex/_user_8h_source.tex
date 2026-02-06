@@ -1,0 +1,29 @@
+\doxysection{User.\+h}
+\hypertarget{_user_8h_source}{}\label{_user_8h_source}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include<string>}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{keyword}{class\ }User\ \{}
+\DoxyCodeLine{00005\ \textcolor{keyword}{protected}:}
+\DoxyCodeLine{00006\ \ \ \ \ std::string\ loginid;}
+\DoxyCodeLine{00007\ \ \ \ \ std::string\ password;}
+\DoxyCodeLine{00008\ \ \ \ \ \textcolor{keywordtype}{int}\ userType;\textcolor{comment}{//0\ for\ librarian,\ 1\ for\ customer}}
+\DoxyCodeLine{00009\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00010\ \ \ \ \ User\ (std::string\ \textcolor{keywordtype}{id},\ std::string\ pass,\ \textcolor{keywordtype}{int}\ type);}
+\DoxyCodeLine{00011\ \ \ \ \ User\ ();}
+\DoxyCodeLine{00012\ \ \ \ \ }
+\DoxyCodeLine{00013\ \ \ \ \ \textcolor{keywordtype}{bool}\ loginToAccount\ (\textcolor{keyword}{const}\ std::string\&\ userId,\ \textcolor{keyword}{const}\ std::string\&\ password);}
+\DoxyCodeLine{00014\ \ \ \ \ \textcolor{keywordtype}{bool}\ signUp\ (\textcolor{keyword}{const}\ std::string\&\ userId,\ \textcolor{keyword}{const}\ std::string\&\ password,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{int}\ userType);}
+\DoxyCodeLine{00015\ \ \ \ \ \textcolor{keywordtype}{int}\ getUserType()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ userType;\ \}}
+\DoxyCodeLine{00016\ \ \ \ \ std::string\ getUserId\ ()\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00017\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ loginid;}
+\DoxyCodeLine{00018\ \ \ \ \ \}}
+\DoxyCodeLine{00019\ \ \ \ \ std::string\ getPassword\ ()\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00020\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ password;}
+\DoxyCodeLine{00021\ \ \ \ \ \}}
+\DoxyCodeLine{00022\ \ \ \ \ }
+\DoxyCodeLine{00023\ \ \ \ \ \string~User\ ()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00024\ \};}
+
+\end{DoxyCode}

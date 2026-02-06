@@ -1,0 +1,80 @@
+\doxysection{Lib\+Man\+Sys1/\+\+Book.cpp File Reference}
+\hypertarget{_book_8cpp}{}\label{_book_8cpp}\index{LibManSys1/Book.cpp@{LibManSys1/Book.cpp}}
+{\ttfamily \+\#include "{}json.\+hpp"{}}\newline
+{\ttfamily \+\#include $<$fstream$>$}\newline
+{\ttfamily \+\#include $<$iostream$>$}\newline
+{\ttfamily \+\#include "{}Book.\+h"{}}\newline
+{\ttfamily \+\#include "{}Utils.\+h"{}}\newline
+{\ttfamily \+\#include $<$sstream$>$}\newline
+\doxysubsubsection*{Typedefs}
+\begin{DoxyCompactItemize}
+\item 
+using \doxymbox{\hyperlink{_book_8cpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}} = nlohmann::\+json
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+bool \doxymbox{\hyperlink{_book_8cpp_a092459ea294d42cef83ca16bf2896512}{Find\+Book}} (const std::\+string book\+Title)
+\item 
+bool \doxymbox{\hyperlink{_book_8cpp_a685bea3cf9c84edff9ae70f432be294a}{remove\+Book}} (const std::\+string book\+Title)
+\item 
+bool \doxymbox{\hyperlink{_book_8cpp_ab32489d53e3d09dccf2211d49ff57e09}{increase\+Bookby\+One}} (const std::\+string book\+Title)
+\item 
+bool \doxymbox{\hyperlink{_book_8cpp_a95891c6bcb2b125d0f12b682e0e164c8}{decrease\+Bookby\+One}} (const std::\+string book\+Title)
+\item 
+void \doxymbox{\hyperlink{_book_8cpp_ac016329907f2f3f1540d153ee8fcbbc4}{smartsearch}} (std::\+string searching\+Book\+Title)
+\item 
+void \doxymbox{\hyperlink{_book_8cpp_a6bd6953ede54274490ff1b54eba0abfd}{smartsearchby\+Genre}} (std::\+string searching\+Book\+Genre)
+\end{DoxyCompactItemize}
+
+
+\label{doc-typedef-members}
+\Hypertarget{_book_8cpp_doc-typedef-members}
+\doxysubsection{Typedef Documentation}
+\Hypertarget{_book_8cpp_ab701e3ac61a85b337ec5c1abaad6742d}\index{Book.cpp@{Book.cpp}!json@{json}}
+\index{json@{json}!Book.cpp@{Book.cpp}}
+\doxysubsubsection{\texorpdfstring{json}{json}}
+{\footnotesize\ttfamily \label{_book_8cpp_ab701e3ac61a85b337ec5c1abaad6742d} 
+using \doxymbox{\hyperlink{_book_8cpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}} = nlohmann::\+json}
+
+
+
+\label{doc-func-members}
+\Hypertarget{_book_8cpp_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{_book_8cpp_a95891c6bcb2b125d0f12b682e0e164c8}\index{Book.cpp@{Book.cpp}!decreaseBookbyOne@{decreaseBookbyOne}}
+\index{decreaseBookbyOne@{decreaseBookbyOne}!Book.cpp@{Book.cpp}}
+\doxysubsubsection{\texorpdfstring{decreaseBookbyOne()}{decreaseBookbyOne()}}
+{\footnotesize\ttfamily \label{_book_8cpp_a95891c6bcb2b125d0f12b682e0e164c8} 
+bool decrease\+Bookby\+One (\begin{DoxyParamCaption}\item[{const std::\+string}]{book\+Title}{}\end{DoxyParamCaption})}
+
+\Hypertarget{_book_8cpp_a092459ea294d42cef83ca16bf2896512}\index{Book.cpp@{Book.cpp}!FindBook@{FindBook}}
+\index{FindBook@{FindBook}!Book.cpp@{Book.cpp}}
+\doxysubsubsection{\texorpdfstring{FindBook()}{FindBook()}}
+{\footnotesize\ttfamily \label{_book_8cpp_a092459ea294d42cef83ca16bf2896512} 
+bool Find\+Book (\begin{DoxyParamCaption}\item[{const std::\+string}]{book\+Title}{}\end{DoxyParamCaption})}
+
+\Hypertarget{_book_8cpp_ab32489d53e3d09dccf2211d49ff57e09}\index{Book.cpp@{Book.cpp}!increaseBookbyOne@{increaseBookbyOne}}
+\index{increaseBookbyOne@{increaseBookbyOne}!Book.cpp@{Book.cpp}}
+\doxysubsubsection{\texorpdfstring{increaseBookbyOne()}{increaseBookbyOne()}}
+{\footnotesize\ttfamily \label{_book_8cpp_ab32489d53e3d09dccf2211d49ff57e09} 
+bool increase\+Bookby\+One (\begin{DoxyParamCaption}\item[{const std::\+string}]{book\+Title}{}\end{DoxyParamCaption})}
+
+\Hypertarget{_book_8cpp_a685bea3cf9c84edff9ae70f432be294a}\index{Book.cpp@{Book.cpp}!removeBook@{removeBook}}
+\index{removeBook@{removeBook}!Book.cpp@{Book.cpp}}
+\doxysubsubsection{\texorpdfstring{removeBook()}{removeBook()}}
+{\footnotesize\ttfamily \label{_book_8cpp_a685bea3cf9c84edff9ae70f432be294a} 
+bool remove\+Book (\begin{DoxyParamCaption}\item[{const std::\+string}]{book\+Title}{}\end{DoxyParamCaption})}
+
+\Hypertarget{_book_8cpp_ac016329907f2f3f1540d153ee8fcbbc4}\index{Book.cpp@{Book.cpp}!smartsearch@{smartsearch}}
+\index{smartsearch@{smartsearch}!Book.cpp@{Book.cpp}}
+\doxysubsubsection{\texorpdfstring{smartsearch()}{smartsearch()}}
+{\footnotesize\ttfamily \label{_book_8cpp_ac016329907f2f3f1540d153ee8fcbbc4} 
+void smartsearch (\begin{DoxyParamCaption}\item[{std::\+string}]{searching\+Book\+Title}{}\end{DoxyParamCaption})}
+
+\Hypertarget{_book_8cpp_a6bd6953ede54274490ff1b54eba0abfd}\index{Book.cpp@{Book.cpp}!smartsearchbyGenre@{smartsearchbyGenre}}
+\index{smartsearchbyGenre@{smartsearchbyGenre}!Book.cpp@{Book.cpp}}
+\doxysubsubsection{\texorpdfstring{smartsearchbyGenre()}{smartsearchbyGenre()}}
+{\footnotesize\ttfamily \label{_book_8cpp_a6bd6953ede54274490ff1b54eba0abfd} 
+void smartsearchby\+Genre (\begin{DoxyParamCaption}\item[{std::\+string}]{searching\+Book\+Genre}{}\end{DoxyParamCaption})}
+

@@ -1,0 +1,30 @@
+\doxysection{User.\+h}
+\hypertarget{_user_8h_source}{}\label{_user_8h_source}\index{LibManSys1/User.h@{LibManSys1/User.h}}
+\doxymbox{\hyperlink{_user_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include<string>}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{class_user_a7eeb7158e24947c9141f81bcb923902a}{User}}\ \{}
+\DoxyCodeLine{00005\ \textcolor{keyword}{protected}:}
+\DoxyCodeLine{00006\ \ \ \ \ std::string\ \doxymbox{\hyperlink{class_user_a81c5667f36ae82306f0f5163a5d8a9a2}{loginid}};}
+\DoxyCodeLine{00007\ \ \ \ \ std::string\ \doxymbox{\hyperlink{class_user_ac2f2e75b15e8eb6cbb030fc85a6cd59f}{password}};}
+\DoxyCodeLine{00008\ \ \ \ \ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{class_user_afb6cf9f71c6d557ee34cad985531a273}{userType}};\textcolor{comment}{//0\ for\ librarian,\ 1\ for\ customer}}
+\DoxyCodeLine{00009\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00010\ \ \ \ \ \doxymbox{\hyperlink{class_user_a4a0137053e591fbb79d9057dd7d2283d}{User}}\ (std::string\ \textcolor{keywordtype}{id},\ std::string\ pass,\ \textcolor{keywordtype}{int}\ type);}
+\DoxyCodeLine{00011\ \ \ \ \ \doxymbox{\hyperlink{class_user_a4a0137053e591fbb79d9057dd7d2283d}{User}}\ ();}
+\DoxyCodeLine{00012\ \ \ \ \ }
+\DoxyCodeLine{00013\ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{class_user_a3e4afd5e03b66a8f8fe40479617c2ac0}{loginToAccount}}\ (\textcolor{keyword}{const}\ std::string\&\ userId,\ \textcolor{keyword}{const}\ std::string\&\ \doxymbox{\hyperlink{class_user_ac2f2e75b15e8eb6cbb030fc85a6cd59f}{password}});}
+\DoxyCodeLine{00014\ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{class_user_ad019b7dcc570f27dda5ac677fe8e951c}{signUp}}\ (\textcolor{keyword}{const}\ std::string\&\ userId,\ \textcolor{keyword}{const}\ std::string\&\ \doxymbox{\hyperlink{class_user_ac2f2e75b15e8eb6cbb030fc85a6cd59f}{password}},\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{class_user_afb6cf9f71c6d557ee34cad985531a273}{userType}});}
+\DoxyCodeLine{00015\ \ \ \ \ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{class_user_a07918191a9de095ce3b21135cb1ef493}{getUserType}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \doxymbox{\hyperlink{class_user_afb6cf9f71c6d557ee34cad985531a273}{userType}};\ \}}
+\DoxyCodeLine{00016\ \ \ \ \ std::string\ \doxymbox{\hyperlink{class_user_ab4dd57dcf8efbb770666efef2cdf6503}{getUserId}}\ ()\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00017\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \doxymbox{\hyperlink{class_user_a81c5667f36ae82306f0f5163a5d8a9a2}{loginid}};}
+\DoxyCodeLine{00018\ \ \ \ \ \}}
+\DoxyCodeLine{00019\ \ \ \ \ std::string\ \doxymbox{\hyperlink{class_user_a180e5acdc4b150463652d90d54caa8fc}{getPassword}}\ ()\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00020\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \doxymbox{\hyperlink{class_user_ac2f2e75b15e8eb6cbb030fc85a6cd59f}{password}};}
+\DoxyCodeLine{00021\ \ \ \ \ \}}
+\DoxyCodeLine{00022\ \ \ \ \ }
+\DoxyCodeLine{00023\ \ \ \ \ \doxymbox{\hyperlink{class_user_aaaa11924d837d07cbf5deb2cb71b83c1}{\string~User}}\ ()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00024\ \};}
+
+\end{DoxyCode}

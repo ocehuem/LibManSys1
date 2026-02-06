@@ -1,0 +1,35 @@
+\doxysection{Customer.\+h}
+\hypertarget{_customer_8h_source}{}\label{_customer_8h_source}\index{LibManSys1/Customer.h@{LibManSys1/Customer.h}}
+\doxymbox{\hyperlink{_customer_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include<vector>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_user_8h}{User.h}}"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}json.hpp"{}}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ <fstream>}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include"{}\doxymbox{\hyperlink{_utils_8h}{Utils.h}}"{}}}
+\DoxyCodeLine{00010\ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{_customer_8h_af93f36ff56a5dc11d97cc4dd1031e452}{FindCustomerInJson}}\ (\textcolor{keyword}{const}\ std::string\ loginid1);}
+\DoxyCodeLine{00011\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{_customer_8h_a8fa2047d2fdc6a82565b74d2febfddcd}{AddEmptyCustomer}}\ (\textcolor{keyword}{const}\ std::string\&\ userId1);}
+\DoxyCodeLine{00012\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{_customer_8h_af982bafca35abca0a51a54f20027f471}{viewCustomersdetails}}\ ();}
+\DoxyCodeLine{00013\ std::vector\ <std::string>\ \doxymbox{\hyperlink{_customer_8h_a4f99da913d81ab198b3fa8d0f8927f22}{getBookTitleVecFromJson}}\ (std::string\ userId1);}
+\DoxyCodeLine{00014\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{class_customer_a7032b5ed3a436e051303b59e3b5bb5bb}{Customer}}\ :\ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_user_a7eeb7158e24947c9141f81bcb923902a}{User}}\ \{}
+\DoxyCodeLine{00015\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00016\ \ \ \ \ \textcolor{keyword}{const}\ std::string\ \ \doxymbox{\hyperlink{class_customer_a5df6dffa29b8a6bc3b833827fe465170}{loginid}};}
+\DoxyCodeLine{00017\ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{class_customer_a2ec9628332bb435de56999e29ef3a994}{BookLimit}}\{\ 3\ \};}
+\DoxyCodeLine{00018\ \ \ \ \ std::vector<std::string>\ \doxymbox{\hyperlink{class_customer_ae4c53cc6b8d5722d4f7f5e1f76cdf76f}{BookTitleVec}}\{\};\ \textcolor{comment}{//\ retrieve\ from\ json\ on\ initialisation}}
+\DoxyCodeLine{00019\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00020\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_customer_a8e9ef08f02142245153fae709289fc23}{displayBorrowedbooks}}\ ();}
+\DoxyCodeLine{00021\ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{class_customer_a0d1c4016c771bd048f500934522ba4c9}{checkin}}\ (\textcolor{keyword}{const}\ std::string\&\ bookTitle);}
+\DoxyCodeLine{00022\ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{class_customer_adff479d54d829a4a38436ddbc33781ac}{checkout}}\ (\textcolor{keyword}{const}\ std::string\&\ bookTitle);}
+\DoxyCodeLine{00023\ \ \ \ \ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{class_customer_a596c57b60a68c651f88dd449338269f8}{getBookLimit}}\ ()\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00024\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \doxymbox{\hyperlink{class_customer_a2ec9628332bb435de56999e29ef3a994}{BookLimit}};}
+\DoxyCodeLine{00025\ \ \ \ \ \}}
+\DoxyCodeLine{00026\ \ \ \ \ \doxymbox{\hyperlink{class_customer_a7032b5ed3a436e051303b59e3b5bb5bb}{Customer}}\ (\textcolor{keyword}{const}\ std::string\ userId1,\ \textcolor{keyword}{const}\ std::vector<std::string>\&\ bookVec1,\textcolor{keyword}{const}\ \textcolor{keywordtype}{int}\ booklimit=3);}
+\DoxyCodeLine{00027\ \ \ \ \ \doxymbox{\hyperlink{class_customer_ad3883f226897e5b637420dda65e11eaa}{\string~Customer}}\ ()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00028\ \ \ \ }
+\DoxyCodeLine{00029\ \};}
+
+\end{DoxyCode}

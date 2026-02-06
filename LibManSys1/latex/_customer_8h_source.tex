@@ -1,0 +1,34 @@
+\doxysection{Customer.\+h}
+\hypertarget{_customer_8h_source}{}\label{_customer_8h_source}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include<vector>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}User.h"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}json.hpp"{}}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ <fstream>}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include"{}Utils.h"{}}}
+\DoxyCodeLine{00010\ \textcolor{keywordtype}{bool}\ FindCustomerInJson\ (\textcolor{keyword}{const}\ std::string\ loginid1);}
+\DoxyCodeLine{00011\ \textcolor{keywordtype}{void}\ AddEmptyCustomer\ (\textcolor{keyword}{const}\ std::string\&\ userId1);}
+\DoxyCodeLine{00012\ \textcolor{keywordtype}{void}\ viewCustomersdetails\ ();}
+\DoxyCodeLine{00013\ std::vector\ <std::string>\ getBookTitleVecFromJson\ (std::string\ userId1);}
+\DoxyCodeLine{00014\ \textcolor{keyword}{class\ }Customer\ :\ \textcolor{keyword}{public}\ User\ \{}
+\DoxyCodeLine{00015\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00016\ \ \ \ \ \textcolor{keyword}{const}\ std::string\ \ loginid;}
+\DoxyCodeLine{00017\ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{int}\ BookLimit\{\ 3\ \};}
+\DoxyCodeLine{00018\ \ \ \ \ std::vector<std::string>\ BookTitleVec\{\};\ \textcolor{comment}{//\ retrieve\ from\ json\ on\ initialisation}}
+\DoxyCodeLine{00019\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00020\ \ \ \ \ \textcolor{keywordtype}{void}\ displayBorrowedbooks\ ();}
+\DoxyCodeLine{00021\ \ \ \ \ \textcolor{keywordtype}{bool}\ checkin\ (\textcolor{keyword}{const}\ std::string\&\ bookTitle);}
+\DoxyCodeLine{00022\ \ \ \ \ \textcolor{keywordtype}{bool}\ checkout\ (\textcolor{keyword}{const}\ std::string\&\ bookTitle);}
+\DoxyCodeLine{00023\ \ \ \ \ \textcolor{keywordtype}{int}\ getBookLimit\ ()\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00024\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ BookLimit;}
+\DoxyCodeLine{00025\ \ \ \ \ \}}
+\DoxyCodeLine{00026\ \ \ \ \ Customer\ (\textcolor{keyword}{const}\ std::string\ userId1,\ \textcolor{keyword}{const}\ std::vector<std::string>\&\ bookVec1,\textcolor{keyword}{const}\ \textcolor{keywordtype}{int}\ booklimit=3);}
+\DoxyCodeLine{00027\ \ \ \ \ \string~Customer\ ()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00028\ \ \ \ }
+\DoxyCodeLine{00029\ \};}
+
+\end{DoxyCode}
